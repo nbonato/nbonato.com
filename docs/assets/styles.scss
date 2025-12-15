@@ -1,0 +1,13 @@
+$govuk-assets-path: "/assets/";
+$_font-family: "Segoe UI Variable", sans-serif;
+
+@use "pkg:@x-govuk/govuk-eleventy-plugin";
+
+@use "pkg:govuk-frontend/dist/govuk" with (
+  $govuk-assets-path: $govuk-assets-path,
+  $govuk-font-family: $_font-family,
+  $govuk-brand-colour: #dc322f,
+);
+
+
+
